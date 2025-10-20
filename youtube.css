@@ -1,0 +1,302 @@
+@import url("https://fonts.google.com/css2?family=Roboto:wght@100&display=swap");
+
+*{   /**inital stage this setting should be set**/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+.container{
+    width: 100vw;
+    height: 100vh;
+}
+
+.navbar{
+    position: sticky;
+    top: 0;/**making nav fixed while scrolling**/
+    background-color: black; /**svg extension icons/img can be edited**/
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+
+}
+
+.leftNav{
+    display: flex;
+}
+
+.leftNav img:nth-child(2){/**property used for the adjustment
+    of the second logo inside leftNav div**/
+    width: 90px;
+}
+
+.centerNav{
+    width: 60%;/**according to parent element width will adjust **/
+    display: flex;
+    justify-content: center;
+    
+}
+
+.centerNav>input{/**child selector property**/
+    background-color: black;
+    font-size: 17px;
+    border: none;
+    width: 55%;
+    padding: 7px 15px;
+    border: 1px solid #222222;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+
+
+}
+
+.centerNav img:nth-child(2){
+    padding: 3px 10px;
+    background-color: #303030;  
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.centerNav img:nth-child(3){
+    margin-left: 20px;
+}
+
+.rightNavbar{
+    display: flex;
+    gap: 20px;
+}
+
+.rightNavbar img:nth-child(3){
+    width: 30px;
+    border-radius: 50%;
+}
+
+.ytprem{
+    display: flex;
+    flex-direction: column; /**point to be noted**/
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+
+}
+
+.ytdesc h2{
+    font-family: Roboto, Arial, sans-serif;
+    text-align: center;
+    font-weight: lighter;
+    font-size: 32px;
+    line-height: 40px; /**increse distance between line**/
+
+}
+
+.ytpremdetails{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.ytpremdetails  button{
+    padding: 10px 15px;
+    border-radius: 20px;
+    width: 40%;
+    border: none;
+    font-weight: 600;
+    background-color: #3ea6ff;
+}
+
+.ytpremdetails p:nth-child(2){
+    font-size: 25px;
+    font-weight: lighter;
+
+}
+
+.ann{/**use of span tag here instead of p cause it will get into new line**/
+    color: #76c4ff;
+}
+.ytpremdetails p:nth-child(4){
+    color: #3ebaff;
+}
+
+.features{
+    background-color: black;
+    color: white;
+    display: flex;
+    height: 60%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.features div:nth-child(1),.features div:nth-child(2),.features div:nth-child(3){
+    width: 18%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.features div:nth-child(1)> p,.features div:nth-child(2) >p,.features div:nth-child(3)>p{
+    color: rgba(226, 226, 226, 0.711);/**element selector using child selector**/
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.bg1{
+    background-image: url(bg1.jpeg);
+    height: 60%;
+    background-size: cover;
+}
+
+.bg1 div h2{
+    color:white;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.bg1 div{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 170px 0 0 750px;
+}
+
+.bg1 div p{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(255, 255, 255, 0.54) ;
+}
+
+.bg2{
+    background-image: url(bg2.jpeg);
+    height: 60%;
+    background-size: cover;
+}
+.bg3{
+    background-image: url(bg3.jpeg);
+    height: 60%;
+    background-size: cover;
+}
+.bg4{
+    background-image: url(bg4.jpeg);
+    height: 60%;
+    background-size: cover;
+}
+
+.bg2 div h2{
+    color:white;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.bg2 div{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 170px 0 0 350px;
+}
+
+.bg2 div p{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(255, 255, 255, 0.54) ;
+}
+
+.bg3 div h2{
+    color:white;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.bg3 div{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 170px 0 0 750px;
+}
+
+.bg3 div p{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(255, 255, 255, 0.54) ;
+}
+
+.bg4 div h2{
+    color:white;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.bg4 div{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 170px 0 0 250px;
+}
+
+.bg4 div p{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    color: rgba(255, 255, 255, 0.54) ;
+}
+
+.faqs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    gap: 50px;
+    height: 61%;
+}
+
+.faqdetail{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.faqdetail p{
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.drop{ 
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+hr{
+   
+    opacity: 0.4;
+}
+
+.helpcenter p{
+    font-size: 15px;
+    font-weight: 800;
+   padding-right: 500px;
+    
+}
+
+.helpcenter p span{
+    color: #3ea6ff;
+   
+
+}
